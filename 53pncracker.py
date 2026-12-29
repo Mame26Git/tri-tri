@@ -1,5 +1,9 @@
 # Test p = 143407441 (the 53rd known exponent) without building the full number
 p = 143407441
-last_two_digits = (pow(100, p - 1, 100) * (pow(100, p, 100) - 1)) % 100
+digits = 100
+mod = 10**digits
+
+
+last_digits = (pow(2, p - 1, mod) * (pow(2, p, mod) - 1)) % mod
 # The 53rd perfect number is not been discovered, but...
-print(last_two_digits)  # Outputs 36 (ends in 6)
+print(str(last_digits).zfill(digits))
