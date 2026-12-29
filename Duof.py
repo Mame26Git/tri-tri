@@ -6,7 +6,7 @@ exact_val = math.factorial(math.factorial(n))
 print(f"({n}!)! has {len(str(exact_val))} digits")
 
 # 2. Digit count & leading digits for larger n (e.g., n = 12)
-n_large = 12
+n_large = 151
 inner = math.factorial(n_large)
 # log10(k!) = lgamma(k + 1) / ln(10)
 log10_val = math.lgamma(inner + 1) / math.log(10)
