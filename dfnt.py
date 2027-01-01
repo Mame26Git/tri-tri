@@ -2,7 +2,7 @@ from decimal import Decimal, getcontext
 import math
 
 # Need > 530 digits of precision so fractional part stays accurate after subtracting a 266-digit integer
-getcontext().prec = 600
+getcontext().prec = 2147483647
 
 n = 150
 k = Decimal(math.factorial(n))
